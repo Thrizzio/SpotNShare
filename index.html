@@ -5,64 +5,156 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SpotShare</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
 </head>
 <body>
-    <header>
-     <section class="headbar">
-        <div class="logo_container">
-            <img src="#" alt="sportshare_logo">
-        </div>
-        <div class="options_bar">
-            <button>
-                All Spots 
-            </button>
-            <button>
-                Food Spots 
-            </button>
-            <button>
-                Exploring Spots
-            </button>
-        </div>
-     </section>   
-    </header>
-    <main>
-        <section class="post_container">
-            <article class="post_card">
-                <!-- each post should have an unique id  -->
-                <div class="post_head">
-                    <img src="" alt="pfp">
-                    <h5 class="un">
-                        Username
-                    </h5>
-                </div>
-                <div class="post_content">
-                    <div class="post_pics">
-                        <!-- Contains imagegs of the post  -->
+       <!-- Main Container -->
+    <div class="relative min-h-screen pb-20">
+
+        <!-- Fixed Top Header & Sticky Section Wrapper -->
+        <div id="top-section-wrapper" class="w-full transition-transform duration-300 ease-in-out">
+            <!-- Header Bar -->
+            <header class="flex justify-between items-center p-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-map-marker-alt text-lg text-gray-700"></i>
+                    <div class="flex flex-col text-sm">
+                        <span class="font-medium text-white-700 white_txt">MIT ADT University,</span>
+                        <span class="text-white-500 white_txt">Loni Kalbhor, Pune</span>
                     </div>
-                    <div class="post_details">
-                        <div class="post_title">Post title </div>
-                        <div class="post_caption">Short post caption </div>
-                        <div class="location">
-                            Location of the Spot 
+                    <i class="fas fa-chevron-down text-xs text-gray-500"></i>
+                </div>
+                <div class="flex items-center space-x-1">
+                    <h1 class="text-xl font-bold">SpotShare</h1>
+                    <i class="fas fa-map-marked-alt text-lg text-orange-500"></i>
+                </div>
+            </header>
+
+            <!-- Sticky Search & Filter Section -->
+            <div id="sticky-section" class="p-4 sticky-bar">
+                <div class="flex items-center space-x-2">
+                    <!-- Search Bar -->
+                    <div class="flex-grow relative">
+                        <input type="text" placeholder="Search here...." class="w-full py-2 pl-10 pr-4 rounded-full bg-gray-200 text-gray-700 focus:outline-none focus:ring-2 focus:ring-orange-500">
+                        <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-gray-500"></i>
+                    </div>
+                    <!-- Filter Button -->
+                    <button class="bg-orange-500 p-3 rounded-full text-white shadow-lg focus:outline-none focus:ring-2 focus:ring-orange-500">
+                        <i class="fas fa-filter text-lg"></i>
+                    </button>
+                </div>
+                
+                <!-- Options Menu -->
+                <div class="flex justify-around items-center mt-4 text-sm font-medium">
+                    <button class="px-4 py-2 rounded-full bg-orange-500 text-white shadow-md">Food Spots</button>
+                    <button class="px-4 py-2 rounded-full bg-gray-200 text-gray-700">Places</button>
+                    <button class="px-4 py-2 rounded-full bg-gray-200 text-gray-700">All</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Area with Posts -->
+        <main class="p-4 space-y-6 mt-4">
+
+            <!-- Post Card Example 1 -->
+            <div class="post-card bg-white rounded-xl overflow-hidden shadow-md">
+                <div class="relative">
+                    <div class="image-gallery flex overflow-x-auto snap-x snap-mandatory">
+                        <!-- Post Images -->
+                        <img src="https://placehold.co/600x400/FFB703/023047?text=Image+1" alt="Post image 1" class="w-full flex-shrink-0 snap-center object-cover">
+                        <img src="https://placehold.co/600x400/219EBC/FFFFFF?text=Image+2" alt="Post image 2" class="w-full flex-shrink-0 snap-center object-cover">
+                        <img src="https://placehold.co/600x400/023047/FFB703?text=Image+3" alt="Post image 3" class="w-full flex-shrink-0 snap-center object-cover">
+                    </div>
+                    <!-- Rating -->
+                    <div class="absolute top-2 right-2 flex items-center bg-white px-2 py-1 rounded-full text-sm font-bold shadow-md">
+                        <i class="fas fa-star text-orange-400 text-xs mr-1"></i>
+                        <span>5.0</span>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h2 class="text-lg font-semibold text-gray-800">The Sizzle Shack</h2>
+                    <p class="text-sm text-gray-500 mt-1">A small Description of the post</p>
+                    <div class="flex justify-between items-center mt-4 text-sm text-gray-500">
+                        <div class="flex items-center space-x-1">
+                            <i class="fas fa-map-marker-alt text-orange-500"></i>
+                            <span>Hadapsar, Pune</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <button class="text-gray-400 hover:text-red-500 transition-colors">
+                                <i class="fas fa-heart text-xl"></i>
+                            </button>
+                            <button class="text-gray-400 hover:text-red-500 transition-colors">
+                                <i class="fas fa-flag text-xl"></i>
+                            </button>
                         </div>
                     </div>
-                    <div class="action_menu">
-                        <button>Like</button><button>Comment</button>
-                        <!-- to add a simple comment section for each post  -->
+                </div>
+            </div>
+
+            <!-- Post Card Example 2 -->
+            <div class="post-card bg-white rounded-xl overflow-hidden shadow-md">
+                <div class="relative">
+                    <div class="image-gallery flex overflow-x-auto snap-x snap-mandatory">
+                        <!-- Post Images -->
+                        <img src="https://placehold.co/600x400/8ECAE6/023047?text=Image+1" alt="Post image 1" class="w-full flex-shrink-0 snap-center object-cover">
+                        <img src="https://placehold.co/600x400/FB8500/219EBC?text=Image+2" alt="Post image 2" class="w-full flex-shrink-0 snap-center object-cover">
+                        <img src="https://placehold.co/600x400/023047/FFB703?text=Image+3" alt="Post image 3" class="w-full flex-shrink-0 snap-center object-cover">
+                    </div>
+                    <!-- Rating -->
+                    <div class="absolute top-2 right-2 flex items-center bg-white px-2 py-1 rounded-full text-sm font-bold shadow-md">
+                        <i class="fas fa-star text-orange-400 text-xs mr-1"></i>
+                        <span>4.5</span>
                     </div>
                 </div>
-            </article>
+                <div class="p-4">
+                    <h2 class="text-lg font-semibold text-gray-800">Hidden Lakeside Cafe</h2>
+                    <p class="text-sm text-gray-500 mt-1">A beautiful, serene spot to unwind.</p>
+                    <div class="flex justify-between items-center mt-4 text-sm text-gray-500">
+                        <div class="flex items-center space-x-1">
+                            <i class="fas fa-map-marker-alt text-orange-500"></i>
+                            <span>Near MIT, Loni Kalbhor</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <button class="text-gray-400 hover:text-red-500 transition-colors">
+                                <i class="fas fa-heart text-xl"></i>
+                            </button>
+                            <button class="text-gray-400 hover:text-red-500 transition-colors">
+                                <i class="fas fa-flag text-xl"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Add more post cards here dynamically -->
 
-        </section>
+        </main>
 
-        <footer>
-            <nav>
-                <div class="nav_item">Search </div>
-                <div class="nav_item">Add post </div>
-                <div class="nav_item">Profile </div>
-            </nav>
-        </footer>
-    </main>
+        <!-- Bottom Navigation Bar -->
+        <nav class="fixed bottom-0 left-0 right-0 p-3 border-t border-gray-200 flex justify-evenly items-center shadow-lg rounded-t-2xl nav_bar">
+            <button class="nav-button flex flex-col items-center text-gray-500 active">
+                <i class="fas fa-home text-xl"></i>
+            </button>
+            <button class="nav-button flex flex-col items-center text-gray-500">
+                <i class="fas fa-bookmark text-xl"></i>
+            </button>
+            <button class="bg-orange-500 p-4 rounded-full text-white shadow-xl -mt-6">
+                <i class="fas fa-plus text-2xl"></i>
+            </button>
+            <button class="nav-button flex flex-col items-center text-gray-500">
+                <i class="fas fa-bell text-xl"></i>
+            </button>
+            <button class="nav-button flex flex-col items-center text-gray-500">
+                <i class="fas fa-user-circle text-xl"></i>
+                
+            </button>
+        </nav>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
