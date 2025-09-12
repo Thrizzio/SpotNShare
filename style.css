@@ -44,3 +44,35 @@
             color: white;
             
         }
+
+        /* Add Post Page styling */
+        .form-container {
+            max-width: 600px;
+            margin: auto;
+        }
+        .input-field {
+            @apply w-full p-3 rounded-xl bg-gray-800 text-white placeholder-gray-500 border border-gray-700 focus:outline-none focus:border-orange-500;
+            padding: 10px;
+            border-radius: 20px;
+            width: 90vw;
+        }
+        .input-field:focus{
+            border: 5px solid orange;
+            outline: none;
+            color: black;
+        }
+        .tag-button {
+            @apply px-4 py-2 rounded-full border border-gray-600 text-gray-300 transition-colors duration-200;
+            color: gray;
+            border: 2px solid gray;
+            padding: 10px;
+            border-radius: 35px;
+            transition: 200ms background-color ease;
+        }
+        .tag-button.active {
+            /* @apply bg-orange-500 border-orange-500 text-white;  */
+            background-color: orange;
+            border: 2px solid white;
+            color: white;
+            font-weight: bold;
+        }

@@ -91,3 +91,81 @@ window.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+
+
+// Add Post Page JS 
+// const foodBtn = document.getElementById('food-btn');
+//         const placeBtn = document.getElementById('place-btn');
+//         const tagsContainer = document.getElementById('tags-container');
+//         const descriptionTextarea = document.getElementById('post-description');
+//         const charCounter = document.getElementById('char-counter');
+//         const imageUpload = document.getElementById('image-upload');
+//         const imagePreview = document.getElementById('image-preview');
+
+//         const foodTags = ['Chaat', 'Chinese', 'Cafe', 'Snacks', 'Sweets', 'Beverages', 'Bakery'];
+//         const placeTags = ['Garden', 'Aesthetic', 'Temple', 'Hangout', 'Nature', 'Historical'];
+
+//         let selectedCategory = 'food';
+
+//         function renderTags(tags) {
+//             tagsContainer.innerHTML = '';
+//             tags.forEach(tag => {
+//                 const button = document.createElement('button');
+//                 button.type = 'button';
+//                 button.textContent = tag;
+//                 button.classList.add('tag-button');
+//                 button.addEventListener('click', () => {
+//                     button.classList.toggle('active');
+//                 });
+//                 tagsContainer.appendChild(button);
+//             });
+//         }
+
+//         foodBtn.addEventListener('click', () => {
+//             selectedCategory = 'food';
+//             foodBtn.classList.add('bg-orange-500', 'text-white');
+//             foodBtn.classList.remove('bg-gray-800', 'text-gray-400');
+//             placeBtn.classList.remove('bg-orange-500', 'text-white');
+//             placeBtn.classList.add('bg-gray-800', 'text-gray-400');
+//             renderTags(foodTags);
+//         });
+
+//         placeBtn.addEventListener('click', () => {
+//             selectedCategory = 'place';
+//             placeBtn.classList.add('bg-orange-500', 'text-white');
+//             placeBtn.classList.remove('bg-gray-800', 'text-gray-400');
+//             foodBtn.classList.remove('bg-orange-500', 'text-white');
+//             foodBtn.classList.add('bg-gray-800', 'text-gray-400');
+//             renderTags(placeTags);
+//         });
+
+//         descriptionTextarea.addEventListener('input', () => {
+//             const wordCount = descriptionTextarea.value.split(/\s+/).filter(word => word.length > 0).length;
+//             charCounter.textContent = `${wordCount} / 35 words (approx)`;
+//         });
+
+//         imageUpload.addEventListener('change', (event) => {
+//             const files = event.target.files;
+//             if (files.length > 10) {
+//                 // Using a simple alert for now, you should replace this with a custom modal
+//                 alert('You can only upload a maximum of 10 images.');
+//                 imageUpload.value = ''; // Clear the input
+//                 return;
+//             }
+
+//             imagePreview.innerHTML = '';
+//             Array.from(files).forEach(file => {
+//                 const reader = new FileReader();
+//                 reader.onload = (e) => {
+//                     const img = document.createElement('img');
+//                     img.src = e.target.result;
+//                     img.classList.add('w-full', 'h-24', 'object-cover', 'rounded-lg', 'border', 'border-gray-700');
+//                     imagePreview.appendChild(img);
+//                 };
+//                 reader.readAsDataURL(file);
+//             });
+//         });
+
+//         // Initial render for food tags
+//         renderTags(foodTags);
